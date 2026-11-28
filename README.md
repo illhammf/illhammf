@@ -46,6 +46,24 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/illhammf/illhammf/output/breakout-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/illhammf/illhammf/output/breakout-contribution-graph.svg"
+    />
+    <img
+      alt="Breakout Contribution Game"
+      src="https://raw.githubusercontent.com/illhammf/illhammf/output/breakout-contribution-graph.svg"
+      width="100%"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
       srcset="./profile-3d-contrib/profile-night-green.svg"
     />
     <source
