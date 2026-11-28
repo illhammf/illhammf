@@ -1,3 +1,4 @@
+
 name: Generate Contribution Animations
 
 on:
@@ -19,9 +20,9 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      # ==============================
-      # SNAKE (PLATANE)
-      # ==============================
+      # ========================================
+      # 01. SNAKE CONTRIBUTION
+      # ========================================
       - name: Generate Snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -30,18 +31,18 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      # ==============================
-      # ARCADE GAMES
-      # ==============================
+      # ========================================
+      # 02. ARCADE CONTRIBUTION GAMES
+      # ========================================
       - name: Generate Arcade Games
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           games: 'pacman,breakout,galaga,puzzle-bobble,bomberman,minesweeper,tetris'
 
-      # ==============================
-      # DEPLOY
-      # ==============================
+      # ========================================
+      # 03. DEPLOY TO OUTPUT BRANCH
+      # ========================================
       - name: Deploy all animations
         uses: crazy-max/ghaction-github-pages@v4
         with:
