@@ -275,11 +275,3 @@
 </p>
 
 ---
-
-<div align="center">
-
-**Powered by GitHub Actions**
-
-*Turning contributions into creativity, one commit at a time.*
-
-</div>
