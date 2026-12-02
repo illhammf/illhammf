@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Ilham Firmansyah — Developer and Research Portfolio</title>
+<desc id="desc">Animated portfolio banner for software development, AI, machine learning, research, and leadership.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#11213a"/><stop offset="1" stop-color="#19122e"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#2dd4bf"/><stop offset=".52" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <linearGradient id="name"><stop stop-color="#fff"/><stop offset="1" stop-color="#99f6e4"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#3b82f6" stop-opacity=".28"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity=".07"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+ <clipPath id="clip"><rect width="1600" height="560" rx="26"/></clipPath>
+</defs>
+<style>
+ .float{animation:float 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .float2{animation:float2 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .orbit{animation:spin 20s linear infinite;transform-origin:1300px 260px}
+ .orbit2{animation:spin 15s linear infinite reverse;transform-origin:1300px 260px}
+ .pulse{animation:pulse 3s ease-in-out infinite}
+ .dash{stroke-dasharray:9 14;animation:dash 16s linear infinite}
+ .scan{animation:scan 5s ease-in-out infinite}
+ @keyframes float{50%{transform:translateY(-12px)}}
+ @keyframes float2{50%{transform:translate(9px,10px)}}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{50%{opacity:1}}
+ @keyframes dash{to{stroke-dashoffset:-460}}
+ @keyframes scan{0%,100%{transform:translateY(-65px);opacity:.08}50%{transform:translateY(65px);opacity:.4}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+ <rect width="1600" height="560" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#grid)"/>
+ <circle cx="1300" cy="260" r="360" fill="url(#halo)"/>
+ <circle cx="230" cy="70" r="230" fill="#0d9488" opacity=".12" filter="url(#blur)"/>
+ <circle cx="1500" cy="500" r="230" fill="#7c3aed" opacity=".13" filter="url(#blur)"/>
+ <g fill="#a5f3fc"><circle class="pulse" cx="970" cy="92" r="3" opacity=".4"/><circle class="pulse" cx="1085" cy="450" r="3" opacity=".5"/><circle class="pulse" cx="1510" cy="118" r="2" opacity=".3"/><circle class="pulse" cx="890" cy="350" r="2.5" opacity=".5"/></g>
+ <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".45" class="dash">
+  <path d="M900 0V70H1010V130H1090M1170 0V58H1260V105H1390M1600 130H1515V195H1450V245M1600 420H1510V360H1445V320M1100 560V485H1190V435H1280M920 400H1010V350H1090V300H1140"/>
+ </g>
+ <g transform="translate(112 112)">
+  <rect width="7" height="304" rx="3" fill="url(#accent)"/>
+  <text x="34" y="22" fill="#7ddbd1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4">DEVELOPER • RESEARCH ENTHUSIAST</text>
+  <text x="30" y="112" fill="url(#name)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="-2">ILHAM FIRMANSYAH</text>
+  <text x="34" y="164" fill="#d4deeb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26">Informatics Engineering Student</text>
+  <text x="34" y="210" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1">SOFTWARE DEVELOPMENT  /  AI  /  MACHINE LEARNING</text>
+  <rect x="34" y="242" width="620" height="2" rx="1" fill="url(#accent)"/>
+  <text x="34" y="278" fill="#b7c6d8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Building software. Exploring intelligent systems. Contributing to research.</text>
+  <g transform="translate(34 320)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">
+   <rect y="-17" width="152" height="32" rx="16" fill="#102c3b" stroke="#2dd4bf"/><text x="76" y="4" text-anchor="middle" fill="#99f6e4">ENGINEERING</text>
+   <rect x="166" y="-17" width="112" height="32" rx="16" fill="#142b46" stroke="#60a5fa"/><text x="222" y="4" text-anchor="middle" fill="#bfdbfe">RESEARCH</text>
+   <rect x="292" y="-17" width="130" height="32" rx="16" fill="#251c43" stroke="#a78bfa"/><text x="357" y="4" text-anchor="middle" fill="#ddd6fe">LEADERSHIP</text>
+  </g>
+ </g>
+ <g class="float">
+  <circle cx="1300" cy="260" r="190" fill="#0b1729" fill-opacity=".35" stroke="#8ba7c9" stroke-opacity=".2"/>
+  <circle cx="1300" cy="260" r="151" fill="none" stroke="#7dd3fc" stroke-opacity=".3" stroke-dasharray="3 9"/>
+  <circle cx="1300" cy="260" r="112" fill="#0b1b30" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="1300" cy="260" r="91" fill="#10243b" stroke="#93c5fd" stroke-opacity=".25"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"><path d="M1270 226L1232 260L1270 294" stroke="#5eead4"/><path d="M1330 226L1368 260L1330 294" stroke="#93c5fd"/><path d="M1314 208L1286 312" stroke="#c4b5fd"/></g>
+  <text x="1300" y="350" text-anchor="middle" fill="#b9c8db" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">BUILD • LEARN • CONTRIBUTE</text>
+ </g>
+ <g class="orbit"><circle cx="1300" cy="82" r="13" fill="#0d2939" stroke="#5eead4" stroke-width="3"/><path d="M1294 82h12M1300 76v12" stroke="#99f6e4" stroke-width="2"/></g>
+ <g class="orbit2"><circle cx="1300" cy="82" r="10" fill="#162747" stroke="#a78bfa" stroke-width="3"/></g>
+ <g class="float2"><rect x="1050" y="155" width="72" height="58" rx="12" fill="#10283a" stroke="#5eead4"/><path d="M1067 174h37M1067 185h26M1067 196h31" stroke="#99f6e4" stroke-width="3" stroke-linecap="round"/></g>
+ <g class="float"><rect x="1475" y="300" width="70" height="58" rx="12" fill="#1b1c3a" stroke="#a78bfa"/><path d="M1493 319h34M1493 330h25M1493 341h30" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/></g>
+ <g transform="translate(112 500)" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text fill="#7ddbd1" font-size="12" font-weight="700" letter-spacing="3">PERSONAL PRINCIPLE</text>
+  <text x="176" fill="#cbd5e1" font-size="15" font-style="italic">"Hidup yang paling berarti adalah hidup yang memberi manfaat bagi sesama."</text>
+ </g>
+ <text x="1488" y="503" text-anchor="end" fill="#71839a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">ILLHAMMF</text>
+ <rect width="1600" height="5" fill="url(#accent)"/><rect y="555" width="1600" height="5" fill="url(#accent)" opacity=".7"/>
+ <rect class="scan" width="1600" height="3" fill="#a5f3fc" opacity=".15"/>
+</g></svg>
