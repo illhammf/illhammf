@@ -1,7 +1,7 @@
 <p align="center">
   <img
-    src="./assets/header-banner-v5.svg"
-    alt="Ilham Firmansyah - Developer and Research Portfolio"
+    src="./assets/header-banner-animated-v6.svg"
+    alt="Ilham Firmansyah - Animated Developer and Research Portfolio"
     width="100%"
   />
 </p>
