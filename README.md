@@ -330,19 +330,6 @@ Research-related contributions acknowledged through publication certificates and
 
 ---
 
-## GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=illhammf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=illhammf&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=illhammf&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
 ## Connect & Collaboration
 
 I am interested in connecting with students, developers, researchers, and technology enthusiasts to exchange knowledge, collaborate on projects, and explore opportunities in software engineering, artificial intelligence, and academic research.
