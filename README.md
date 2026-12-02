@@ -1,15 +1,13 @@
 # Ilham Firmansyah
 
 <p align="center">
-  <img src="./assets/header-banner-v4.svg" alt="Ilham Firmansyah Developer Portfolio" width="100%" />
+  <img src="./assets/header-banner-v4.svg" alt="Ilham Firmansyah — Developer and Research Portfolio" width="100%" />
 </p>
 
-<p align="center">
-  <strong>Informatics Engineering Student | Software Development | AI & Machine Learning</strong>
-</p>
+<h3 align="center">Informatics Engineering Student | Software Development | AI & Machine Learning</h3>
 
 <p align="center">
-  Building software, exploring intelligent systems, and contributing to technology and research.
+  Building software. Exploring intelligent systems. Contributing to technology and research.
 </p>
 
 <p align="center">
@@ -38,31 +36,39 @@
 
 ## About Me
 
-I am an Informatics Engineering undergraduate student at **Universitas Esa Unggul, Indonesia**, interested in software engineering, application development, artificial intelligence, and machine learning.
+I am an Informatics Engineering undergraduate student at **Universitas Esa Unggul, Indonesia**, with an interest in software engineering, application development, artificial intelligence, and machine learning.
 
-My development journey focuses on building practical solutions through programming, system design, API integration, database management, and technology experimentation. I enjoy transforming ideas into functional applications while continuously improving my understanding of software engineering principles.
+My journey in technology involves building practical applications, exploring programming languages, designing backend systems, integrating APIs, managing databases, and experimenting with intelligent technologies. I enjoy learning by doing — turning concepts into implementations, documenting the process, and continuously improving my technical capabilities.
 
-Alongside software development, I actively participate in academic activities, research collaborations, organizational leadership, teaching assistance, and community engagement programs.
+Beyond software development, I am actively involved in academic research, technical writing, organizational leadership, teaching assistance, and community engagement. I believe that technology should not only solve technical problems but also create meaningful value for people.
 
-I also maintain public repositories to document my learning process, organize technical materials, and share programming implementations. These repositories reflect my commitment to continuous learning, practical experimentation, and knowledge sharing.
+I maintain public repositories as a collection of projects, experiments, learning materials, and technical documentation. Each repository represents a part of my continuous learning journey.
+
+### Personal Philosophy
+
+<p align="center">
+  <strong><em>"Hidup yang paling berarti adalah hidup yang memberi manfaat bagi sesama."</em></strong>
+</p>
+
+<p align="center">
+  <sub>The most meaningful life is a life that brings benefits to others.</sub>
+</p>
 
 ### Areas of Interest
 
-- **Software Engineering:** Application development, backend systems, software architecture, and system design.
-- **Web Development:** Dynamic web applications, administrative systems, and backend development.
-- **Mobile Development:** Cross-platform applications using Flutter and Dart.
-- **Artificial Intelligence:** Generative AI integration and AI-powered applications.
-- **Machine Learning:** Data processing, classification, clustering, and predictive modeling.
+- **Software Engineering:** Software architecture, application development, backend systems, and system design.
+- **Web Development:** Dynamic web applications, administrative systems, and business process digitalization.
+- **Mobile Development:** Cross-platform application development using Flutter and Dart.
+- **Artificial Intelligence:** Generative AI, AI-powered applications, and intelligent systems.
+- **Machine Learning:** Data preprocessing, classification, clustering, and predictive modeling.
 - **Cybersecurity & Cryptography:** Cryptographic algorithms and digital document security.
-- **Research & Academic Development:** Technical writing, research collaboration, and academic publications.
-
-### Current Learning Direction
-
-I continuously explore new technologies through structured learning repositories, academic projects, and independent implementations. My current learning direction includes backend engineering, API development, machine learning fundamentals, AI integration, and software quality assurance.
+- **Research & Academic Development:** Technical writing, collaborative research, and academic publications.
 
 ---
 
-## Technical Skills
+## Technical Skills & Technology Stack
+
+I work with various programming languages, frameworks, databases, and development tools through academic coursework, independent learning, and project implementation.
 
 ### Programming Languages
 
@@ -99,82 +105,100 @@ I continuously explore new technologies through structured learning repositories
 
 ### Technical Competencies
 
-| Area | Technologies & Concepts |
+| Category | Skills & Technologies |
 |---|---|
 | Programming | PHP, JavaScript, Python, Java, C++, Dart, C, C#, Rust |
-| Backend Development | Laravel, PHP, Node.js, REST API, GraphQL fundamentals |
+| Backend Development | Laravel, Node.js, REST API, GraphQL fundamentals |
 | Frontend Development | HTML, CSS, JavaScript, React fundamentals |
-| Mobile Development | Flutter, Dart, Provider, mobile application development |
-| Database Management | MariaDB, MySQL, PostgreSQL, SQLite, SQL, CRUD |
+| Mobile Development | Flutter, Dart, Provider, State Management |
+| Database Management | MariaDB, MySQL, PostgreSQL, SQLite, SQL |
 | DevOps & Infrastructure | Docker, Docker Compose, Nginx, Linux, WSL, GitHub Actions |
-| Software Quality Assurance | Cypress, automated testing, End-to-End Testing, regression testing |
-| Artificial Intelligence | Google Gemini API, generative AI integration, conversational applications |
-| Machine Learning | KNN, classification, clustering, data preprocessing, model evaluation |
-| Cryptography | RSA, AES, digital document security |
-| Documentation | README, SRS, BRD, PRD, technical documentation |
+| Software Quality Assurance | Cypress, End-to-End Testing, Regression Testing, Automated Testing |
+| Artificial Intelligence | Google Gemini API, Generative AI Integration |
+| Machine Learning | KNN, Classification, Clustering, Data Preprocessing, Model Evaluation |
+| Cybersecurity | RSA, AES, Cryptography, Digital Document Security |
+| Documentation | README, SRS, BRD, PRD, Technical Documentation |
 
-*Technology experience varies by project and learning stage. Some technologies are explored at a foundational level.*
+*Some technologies are used in project implementations, while others are part of ongoing foundational learning and exploration.*
 
 ---
 
 ## Featured Projects
 
-This section highlights selected application development, engineering, research, and technical experimentation projects.
+A selection of application development, research, engineering, and academic projects.
 
-### 1. Application Development
+### Application Development & Digital Solutions
 
-| Project | Description | Technology | Repository |
+| Project | Description | Technologies | Repository |
 |---|---|---|---|
-| **Laravel 12 Development Boilerplate** | Reusable Laravel starter kit featuring Docker-based development environment, Filament administration, role management, and development automation. | Laravel 12, PHP, Filament, MariaDB, Docker, Nginx, GitHub Actions | [View Repository](https://github.com/illhammf/boilerplate) |
-| **Friday AI** | Personal AI assistant integrated with WhatsApp, supporting conversational interactions and persistent memory. | JavaScript, Node.js, Google Gemini API, SQLite, WhatsApp Web | [View Repository](https://github.com/illhammf/friday-ai) |
-| **Arus** | Personal finance application concept for organizing financial records and managing transactions. | Laravel, PHP, MariaDB, Docker | [View Repository](https://github.com/illhammf/arus-2026) |
-| **Desa Bojong** | Village service website project with administrative functionality and structured system requirements documentation. | PHP, Laravel 12, Filament, MariaDB, Docker, Figma | [View Repository](https://github.com/illhammf/desa-bojong-2026) |
-| **InkusensApp** | Mobile communication-support application developed as part of a community engagement initiative. The supporting machine learning model remains under development. | Flutter, Dart, Machine Learning | In Development |
-| **TeraShilda 2026** | Website project for a food-selling business at Universitas Esa Unggul Tangerang. | Web Development | [View Repository](https://github.com/illhammf/terashilda-2026) |
-| **SiCantik 2026** | Catering website project focused on presenting catering services and business offerings. | PHP, Web Development | [View Repository](https://github.com/illhammf/sicantik-2026) |
-| **SiGanteng 2026** | Barber shop website project for presenting haircut services and business information. | Web Development | [View Repository](https://github.com/illhammf/siganteng-2026) |
+| **Tukang Print Dadakan** | Web-based printing service ordering and management system developed as a capstone project. Includes order management and business operations with payment integration. | Laravel 12, Filament, MariaDB, Midtrans, Docker, Nginx | [View Project](https://github.com/illhammf/tukangprintdadakan-2026) |
+| **InkusenseApp** | Mobile communication-support application developed for a community engagement initiative. Its supporting machine learning model is currently under development. | Flutter, Dart, Machine Learning | [View Project](https://github.com/illhammf/inkusense-app) |
+| **Laravel 12 Development Boilerplate** | Reusable Laravel starter kit featuring a Docker-based environment, Filament administration, role management, and development automation. | Laravel 12, PHP, Filament, MariaDB, Docker, Nginx | [View Project](https://github.com/illhammf/boilerplate) |
+| **Friday AI** | Personal AI assistant integrated with WhatsApp, featuring conversational interaction and persistent memory. | JavaScript, Node.js, Google Gemini API, SQLite, WhatsApp Web | [View Project](https://github.com/illhammf/friday-ai) |
+| **Arus** | Personal finance application concept for organizing financial records, transactions, and financial monitoring. | Laravel, PHP, MariaDB, Docker | [View Project](https://github.com/illhammf/arus-2026) |
+| **Desa Bojong** | Village service website project with administrative functionality and structured system requirements documentation. | PHP, Laravel 12, Filament, MariaDB, Docker, Figma | [View Project](https://github.com/illhammf/desa-bojong-2026) |
+| **Laporan Keuangan 2026** | Personal finance website for recording cash and non-cash transactions, monthly financial reports, and balance monitoring. | PHP, Web Development | [View Project](https://github.com/illhammf/laporankeuangan-2026) |
+| **TeraShilda 2026** | Website project for a food-selling business at Universitas Esa Unggul Tangerang. | Web Development | [View Project](https://github.com/illhammf/terashilda-2026) |
+| **SiCantik 2026** | Catering website project for presenting catering services and business offerings. | PHP, Web Development | [View Project](https://github.com/illhammf/sicantik-2026) |
+| **SiGanteng 2026** | Barber shop website project for presenting haircut services and business information. | PHP, Web Development | [View Project](https://github.com/illhammf/siganteng-2026) |
 
-### 2. Artificial Intelligence, Machine Learning & Security
+### Artificial Intelligence, Machine Learning & Cybersecurity
 
-| Project | Description | Technology | Repository |
+| Project | Description | Technologies | Repository |
 |---|---|---|---|
-| **RSA Digital Document Security** | Python project exploring RSA-based cryptographic implementation for digital document security. | Python, RSA, Cryptography | [View Repository](https://github.com/illhammf/rsa-digital-document-security) |
-| **Machine Learning** | Structured bilingual learning repository covering theoretical foundations, mathematical concepts, implementations, experiments, and practical projects. | Python, Machine Learning, Data Science | [View Repository](https://github.com/illhammf/machine-learning) |
-| **Student Graduation Prediction** | Academic research project applying K-Nearest Neighbors to classify student graduation outcomes using academic data. | Python, KNN, Machine Learning | [View Repository](https://github.com/illhammf/prediksi-kelulusan-mahasiswa) |
+| **Machine Learning** | Bilingual learning repository covering theoretical foundations, mathematical concepts, implementations from scratch, experiments, and practical projects. | Python, Machine Learning | [View Project](https://github.com/illhammf/machine-learning) |
+| **Student Graduation Prediction** | Academic research project applying K-Nearest Neighbors to classify student graduation outcomes using academic data. | Python, KNN, Machine Learning | [View Project](https://github.com/illhammf/prediksi-kelulusan-mahasiswa) |
+| **RSA Digital Document Security** | Python project exploring RSA-based cryptographic implementation for digital document security. | Python, RSA, Cryptography | [View Project](https://github.com/illhammf/rsa-digital-document-security) |
+| **AES Cryptography — UTS** | Cryptography coursework project analyzing AES-128, AES-192, and AES-256, including AES-256-GCM encryption and decryption implementation with tests. | Python, AES, AES-GCM, Unit Testing | [View Project](https://github.com/illhammf/kriptografi-aes-uts) |
+| **HoaxShield AI Detection Platform** | AI-related project exploring a platform for hoax detection. | HTML, AI Exploration | [View Project](https://github.com/illhammf/hoaxshield_ai_detection_platform) |
+| **Machine-AI** | Forked repository maintained as part of exploring machine learning and artificial intelligence resources. | Jupyter Notebook | [View Repository](https://github.com/illhammf/Machine-AI) |
 
-### 3. Software Quality Assurance
+### Software Quality Assurance & Academic Projects
 
-| Project | Description | Technology | Repository |
+| Project | Description | Technologies | Repository |
 |---|---|---|---|
-| **SQA OrangeHRM Cypress** | Automated End-to-End testing project for OrangeHRM, covering login and CRUD functionality as part of regression testing. | JavaScript, Cypress, Node.js, E2E Testing | [View Repository](https://github.com/illhammf/sqa-orangehrm-cypress) |
-
-### 4. Academic & Programming Projects
-
-| Project | Description | Technology | Repository |
-|---|---|---|---|
-| **Kuis PBO 100 Soal** | Java console-based quiz application featuring 100 randomized multiple-choice questions, timed answers, and PostgreSQL-based score recording. | Java, Maven, JDBC, PostgreSQL | [View Repository](https://github.com/illhammf/kuis-pbo-100soal) |
-| **Kalkulus 2 Grafik** | Mathematical function calculation and 2D graph visualization project developed for Calculus coursework. | C++, Gnuplot, ExprTk | [View Repository](https://github.com/illhammf/kalkulus2-grafik) |
+| **SQA OrangeHRM Cypress** | Automated End-to-End testing project for OrangeHRM, covering login and CRUD functionality as part of regression testing. | JavaScript, Cypress, Node.js | [View Project](https://github.com/illhammf/sqa-orangehrm-cypress) |
+| **Kuis PBO 100 Soal** | Java console-based quiz application featuring 100 randomized multiple-choice questions, timed answers, and PostgreSQL-based score recording. | Java, Maven, JDBC, PostgreSQL | [View Project](https://github.com/illhammf/kuis-pbo-100soal) |
+| **Kalkulus 2 Grafik** | Mathematical function calculation and 2D graph visualization project developed for Calculus coursework. | C++, Gnuplot, ExprTk | [View Project](https://github.com/illhammf/kalkulus2-grafik) |
+| **Proyek Penjualan Starter** | Store sales management application exploring Object-Oriented Programming concepts. | Python, OOP | [View Project](https://github.com/illhammf/proyek_penjualan_starter) |
+| **Perpustakaan Frontend** | Frontend implementation developed as part of a Software Engineering course assignment. | HTML | [View Project](https://github.com/illhammf/perpustakaan-frontend) |
+| **UTS 2026** | Personal portfolio website and progress showcase for the Tukang Print Dadakan final project. | PHP, Web Development | [View Project](https://github.com/illhammf/uts-2026) |
 
 ---
 
 ## Learning Repositories & Technical Documentation
 
-Continuous learning is an important part of my development process. I organize learning materials, programming exercises, practical implementations, and technical documentation into dedicated public repositories.
+I believe that learning should be structured, documented, and continuously improved. These repositories contain programming roadmaps, practical exercises, installation guides, technical notes, and development environment configurations.
 
-These repositories cover programming fundamentals, object-oriented programming, mobile development, API technologies, systems programming, and development environments.
+### Programming Language Learning
 
-| Repository | Description | Learning Topics |
+| Repository | Description | Main Topics |
 |---|---|---|
-| [**Belajar Java**](https://github.com/illhammf/belajar-java) | Structured Java learning repository covering 14 sessions of programming materials, code implementations, and exercises. | Java, OOP, Classes, Objects, Inheritance, Polymorphism |
-| [**Pemrograman Mobile**](https://github.com/illhammf/pemrograman-mobile) | Mobile programming practicum and learning materials using Flutter and Dart. | Flutter, Dart, Provider, State Management, ListView |
-| [**REST GraphQL Lab**](https://github.com/illhammf/rest-graphql-lab) | Independent learning repository exploring REST API and GraphQL concepts, implementation, comparison, and Flutter integration. | REST API, GraphQL, Flutter, API Integration |
-| [**Belajar Dart**](https://github.com/illhammf/belajar-dart) | Beginner-friendly Dart learning materials, from installation and fundamentals to control flow and practical exercises. | Dart, Programming Fundamentals, Control Flow |
-| [**Belajar C++**](https://github.com/illhammf/belajar-cpp) | Structured C++ learning roadmap from fundamentals to intermediate programming. | C++, Algorithms, Data Structures, OOP |
-| [**Belajar C**](https://github.com/illhammf/belajar-c) | C programming roadmap with learning notes, code examples, exercises, and a final project. | C, Algorithms, Data Structures |
+| [**Belajar Java**](https://github.com/illhammf/belajar-java) | Structured Java learning repository covering 14 sessions of programming materials, implementations, and exercises. | Java, OOP, Classes, Objects, Inheritance, Polymorphism |
+| [**Belajar Dart**](https://github.com/illhammf/belajar-dart) | Beginner-friendly Dart learning materials, from installation and fundamentals to control flow and exercises. | Dart, Fundamentals, Control Flow |
+| [**Belajar C++**](https://github.com/illhammf/belajar-cpp) | Structured C++ roadmap from programming fundamentals to intermediate concepts. | C++, Algorithms, Data Structures, OOP |
+| [**Belajar C**](https://github.com/illhammf/belajar-c) | C programming roadmap with notes, source code examples, exercises, and a final project. | C, Algorithms, Data Structures |
 | [**Belajar C#**](https://github.com/illhammf/belajar-csharp) | C# learning roadmap covering programming fundamentals and object-oriented concepts. | C#, OOP, Exception Handling, Collections, LINQ |
-| [**Belajar Rust**](https://github.com/illhammf/belajar_rust) | Initial exploration of the Rust programming language and its fundamental concepts. | Rust, Systems Programming |
-| [**Linux WSL Installation Guide**](https://github.com/illhammf/panduan-install-linux-wsl) | Step-by-step guide to installing and configuring Ubuntu on Windows using WSL 2. | Linux, Ubuntu, WSL 2, PowerShell |
+| [**Belajar Rust**](https://github.com/illhammf/belajar_rust) | Initial exploration of Rust programming language and its fundamental concepts. | Rust, Systems Programming |
+| [**Machine Learning**](https://github.com/illhammf/machine-learning) | Bilingual learning journey covering theory, mathematics, implementations, and experiments. | Python, Machine Learning |
+
+### Application Development & Framework Learning
+
+| Repository | Description | Main Topics |
+|---|---|---|
+| [**Pemrograman Mobile**](https://github.com/illhammf/pemrograman-mobile) | Mobile programming practicum and learning materials using Flutter and Dart. | Flutter, Dart, Provider, State Management |
+| [**REST GraphQL Lab**](https://github.com/illhammf/rest-graphql-lab) | Independent learning repository exploring REST API and GraphQL, including concepts, implementations, comparisons, and Flutter integration. | REST API, GraphQL, Flutter |
+| [**Setup Flutter**](https://github.com/illhammf/setup-flutter) | Guide to configuring Flutter development on WSL2 Ubuntu, Android SDK, VS Code, and physical Android devices. | Flutter, Dart, WSL2, Android SDK, ADB |
+| [**Python in VS Code Guide**](https://github.com/illhammf/panduan-python-vscode) | Step-by-step guide to installing and configuring Python in Visual Studio Code on Windows, including testing and troubleshooting. | Python, VS Code, Windows |
+| [**C++ in VS Code Guide**](https://github.com/illhammf/panduan-cpp-vscode) | Beginner-friendly guide to setting up C++ development on Windows using VS Code and MinGW-w64 through MSYS2 UCRT64. | C++, MinGW-w64, MSYS2, VS Code |
+
+### Development Environment & System Documentation
+
+| Repository | Description | Main Topics |
+|---|---|---|
+| [**Linux WSL Installation Guide**](https://github.com/illhammf/panduan-install-linux-wsl) | Step-by-step guide to installing Ubuntu on Windows using WSL 2, including basic commands and troubleshooting. | Linux, Ubuntu, WSL 2, PowerShell |
 | [**WSL Root Access Guide**](https://github.com/illhammf/wsl-root-access-guide) | Technical documentation for managing Linux directory permissions and accessing WSL directories through Windows File Explorer. | Linux, WSL, Bash, ACL, Permissions |
+| [**Setup PemWeb**](https://github.com/illhammf/setup-pemweb) | Development environment preparation guide for web programming and related coursework. | WSL, GitHub, Docker, Laravel |
 
 ---
 
@@ -188,7 +212,7 @@ September 2026 – Present
 - Assist students in understanding Java programming and Object-Oriented Programming concepts.
 - Support practical learning sessions, programming exercises, and assignments.
 - Help prepare learning materials and GitHub-based programming resources.
-- Support students in understanding programming implementation and problem-solving approaches.
+- Guide students in understanding programming implementations and problem-solving approaches.
 
 ### Head of Education and Knowledge Development Division (PPW)
 
@@ -226,7 +250,8 @@ February 2026 – Present
 - Manage day-to-day printing service operations.
 - Handle customer communication, order processing, and production.
 - Coordinate service delivery and operational activities.
-- Explore digital solutions to support business administration through web-based application development.
+- Develop digital solutions to support business administration and service management.
+- Explore the use of web technologies to improve business workflows.
 
 ---
 
@@ -295,8 +320,6 @@ Research-related contributions acknowledged through publication certificates and
 
 ## Academic Profiles & Research Identity
 
-Explore my academic profiles and research records through the following platforms.
-
 | Platform | Profile |
 |---|---|
 | **ORCID** | [0009-0007-6104-9966](https://orcid.org/0009-0007-6104-9966) |
@@ -322,7 +345,7 @@ Explore my academic profiles and research records through the following platform
 
 ## Connect & Collaboration
 
-I am open to connecting with students, developers, researchers, and technology enthusiasts to exchange knowledge, collaborate on projects, and explore opportunities in software engineering, artificial intelligence, and academic research.
+I am interested in connecting with students, developers, researchers, and technology enthusiasts to exchange knowledge, collaborate on projects, and explore opportunities in software engineering, artificial intelligence, and academic research.
 
 <p align="center">
   <a href="mailto:ilhamfrafli@gmail.com">
@@ -344,7 +367,7 @@ I am open to connecting with students, developers, researchers, and technology e
 # GitHub Contributions
 
 <p align="center">
-  <em>An interactive representation of my GitHub contribution activity through arcade-inspired visualizations.</em>
+  <em>A visual representation of my GitHub contribution activity through arcade-inspired visualizations.</em>
 </p>
 
 <!-- ====================================== -->
