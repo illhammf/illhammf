@@ -1,7 +1,9 @@
-# Ilham Firmansyah
-
 <p align="center">
-  <img src="./assets/header-banner-v4.svg" alt="Ilham Firmansyah — Developer and Research Portfolio" width="100%" />
+  <img
+    src="./assets/header-banner-v5.svg"
+    alt="Ilham Firmansyah - Developer and Research Portfolio"
+    width="100%"
+  />
 </p>
 
 <h3 align="center">Informatics Engineering Student | Software Development | AI & Machine Learning</h3>
