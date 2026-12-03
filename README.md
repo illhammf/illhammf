@@ -487,14 +487,6 @@ I am interested in connecting with students, developers, researchers, and techno
 
 ---
 
-<p align="center">
-  <strong>Thank you for visiting my profile.</strong>
-</p>
-
-<p align="center">
-  <em>Keep learning, keep building, and keep contributing.</em>
-</p>
-
 <!-- FOOTER BANNER -->
 <p align="center">
   <img
