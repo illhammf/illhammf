@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-labelledby="title desc">
+<title id="title">Ilham Firmansyah — Portfolio Footer</title>
+<desc id="desc">Matching animated portfolio footer with navy gradient, teal blue violet accents, circuit paths, and personal motto.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#11213a"/><stop offset="1" stop-color="#19122e"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#2dd4bf"/><stop offset=".52" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#3b82f6" stop-opacity=".25"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity=".065"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <clipPath id="clip"><rect width="1600" height="300" rx="24"/></clipPath>
+</defs>
+<style>
+ .float{animation:float 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .float2{animation:float2 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .dash{stroke-dasharray:9 14;animation:dash 17s linear infinite}
+ .pulse{animation:pulse 3s ease-in-out infinite}
+ .scan{animation:scan 5s ease-in-out infinite}
+ @keyframes float{50%{transform:translateY(-8px)}}
+ @keyframes float2{50%{transform:translate(7px,6px)}}
+ @keyframes dash{to{stroke-dashoffset:-460}}
+ @keyframes pulse{50%{opacity:1}}
+ @keyframes scan{0%,100%{transform:translateY(-45px);opacity:.07}50%{transform:translateY(45px);opacity:.35}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+ <rect width="1600" height="300" fill="url(#bg)"/><rect width="1600" height="300" fill="url(#grid)"/>
+ <circle cx="1280" cy="140" r="300" fill="url(#halo)"/>
+ <circle cx="160" cy="280" r="190" fill="#0d9488" opacity=".11" filter="url(#blur)"/>
+ <circle cx="1510" cy="10" r="190" fill="#7c3aed" opacity=".12" filter="url(#blur)"/>
+ <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".42" class="dash">
+  <path d="M0 68H150V108H245V145H330M1600 60H1480V100H1390V140H1320"/>
+  <path d="M0 240H180V205H260V175H360M1600 245H1460V210H1370V180H1280"/>
+  <path d="M610 0V38H700V62H760M1000 300V260H1090V235H1170"/>
+ </g>
+ <g fill="#99f6e4" class="pulse" opacity=".55"><circle cx="330" cy="145" r="4"/><circle cx="1320" cy="140" r="4"/><circle cx="360" cy="175" r="3"/><circle cx="1280" cy="180" r="3"/></g>
+ <g text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="800" y="91" fill="#7ddbd1" font-size="14" font-weight="700" letter-spacing="5">THANK YOU FOR VISITING</text>
+  <text x="800" y="143" fill="#f8fafc" font-size="31" font-weight="750" letter-spacing="1.4">LET'S BUILD SOMETHING MEANINGFUL</text>
+  <rect x="610" y="166" width="380" height="2" rx="1" fill="url(#accent)"/>
+  <text x="800" y="204" fill="#cbd5e1" font-size="17" font-style="italic">"Hidup yang paling berarti adalah hidup yang memberi manfaat bagi sesama."</text>
+  <text x="800" y="250" fill="#8da1ba" font-size="12" font-weight="650" letter-spacing="3">ILHAM FIRMANSYAH  •  ILLHAMMF</text>
+ </g>
+ <g class="float" transform="translate(430 111)" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+  <rect width="48" height="48" rx="12" fill="#10283a" fill-opacity=".8"/><path d="M17 15L8 24L17 33M31 15L40 24L31 33M27 12L21 36"/>
+ </g>
+ <g class="float2" transform="translate(1122 111)" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" opacity=".85">
+  <rect width="48" height="48" rx="12" fill="#211b3b" fill-opacity=".8"/><path d="M12 14H36M12 24H31M12 34H34"/>
+ </g>
+ <rect width="1600" height="5" fill="url(#accent)"/><rect y="295" width="1600" height="5" fill="url(#accent)" opacity=".8"/>
+ <rect class="scan" width="1600" height="2" fill="#a5f3fc"/>
+</g></svg>
