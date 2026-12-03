@@ -494,3 +494,12 @@ I am interested in connecting with students, developers, researchers, and techno
 <p align="center">
   <em>Keep learning, keep building, and keep contributing.</em>
 </p>
+
+<!-- FOOTER BANNER -->
+<p align="center">
+  <img
+    src="./assets/footer-banner-animated-v6.svg"
+    alt="Ilham Firmansyah - Thank You for Visiting"
+    width="100%"
+  />
+</p>
