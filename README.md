@@ -332,7 +332,7 @@ September 2026 – Present
 ### Head of Education and Knowledge Development Division (PPW)
 
 **BEM Faculty of Computer Science — Universitas Esa Unggul**  
-February 2026 – Present
+February 2026 – December 2026
 
 - Coordinate educational and knowledge development initiatives.
 - Support student development programs and organizational activities.
