@@ -82,25 +82,25 @@ I work with various programming languages, frameworks, databases, and developmen
 ### Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,python,java,cpp,dart,c,cs,rust&theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=php,js,python,java,cpp,dart,c,cs,rust,ts&theme=dark" alt="Programming Languages" />
 </p>
 
 ### Frameworks & Development Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,flutter,html,css,nginx&theme=dark" alt="Frameworks and Development Technologies" />
+  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,sklearn,,tensorflow,flutter,html,css,tailwind,nginx,npm,fastapi,graphql&theme=dark" alt="Frameworks and Development Technologies" />
 </p>
 
 ### Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" alt="Database Technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase&theme=dark" alt="Database Technologies" />
 </p>
 
 ### Development Tools & Infrastructure
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma,githubactions&theme=dark" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=windows,git,github,docker,linux,vscode,figma,githubactions,redhat,cloudflare,cypress,maven,versel&theme=dark" alt="Development Tools" />
 </p>
 
 ### AI, Machine Learning & Data Mining
