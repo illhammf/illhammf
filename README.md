@@ -88,7 +88,7 @@ I work with various programming languages, frameworks, databases, and developmen
 ### Frameworks & Development Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,sklearn,,tensorflow,flutter,html,css,tailwind,nginx,npm,fastapi,graphql&theme=dark" alt="Frameworks and Development Technologies" />
+  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,sklearn,tensorflow,flutter,html,css,tailwind,nginx,npm,fastapi,graphql&theme=dark" alt="Frameworks and Development Technologies" />
 </p>
 
 ### Databases
@@ -100,7 +100,7 @@ I work with various programming languages, frameworks, databases, and developmen
 ### Development Tools & Infrastructure
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,git,github,docker,linux,vscode,figma,githubactions,redhat,cloudflare,cypress,maven,versel&theme=dark" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=windows,git,github,docker,linux,vscode,figma,githubactions,redhat,cloudflare,cypress,maven,vercel&theme=dark" alt="Development Tools" />
 </p>
 
 ### AI, Machine Learning & Data Mining
